@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+  xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 845.06 843.54">
+  <defs>
+    <style>.cls-111,.cls-222,.cls-333{isolation:isolate;}.cls-222{fill:#a2a2c3;}.cls-222,.cls-333{opacity:0.95;}.cls-333{fill:#f5f5fb;}.cls-444{opacity:0.5;mix-blend-mode:multiply;fill:url(#linear-gradient);}</style>
+    <linearGradient id="linear-gradient" x1="422.56" y1="300.13" x2="422.56" y2="247.78" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#a2a2c3" stop-opacity="0.95"/>
+      <stop offset="0.3" stop-color="#bcbcd4" stop-opacity="0.68"/>
+      <stop offset="0.98" stop-color="#fdfdfe" stop-opacity="0.02"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <g class="cls-111">
+    <g id="Layer_2" data-name="Layer 2">
+      <g id="Layer_1-2" data-name="Layer 1">
+        <circle id="Ellipse_79" data-name="Ellipse 79" class="cls-222" cx="422.53" cy="722.46" r="121.09"/>
+        <circle id="Ellipse_80" data-name="Ellipse 80" class="cls-333" cx="121.09" cy="421.18" r="121.09"/>
+        <path id="Path_425" data-name="Path 425" class="cls-222" d="M543.6,119.73V300.09H301.45V119.73a121.08,121.08,0,0,1,242.15,0Z"/>
+        <path id="Path_426" data-name="Path 426" class="cls-333" d="M845.06,421.18A121.4,121.4,0,0,1,724,542.26H543.6L301.45,300.09H724A121.34,121.34,0,0,1,845.06,421.18Z"/>
+        <rect class="cls-444" x="301.06" y="247.78" width="243" height="52.35"/>
+      </g>
+    </g>
+  </g>
+</svg>
