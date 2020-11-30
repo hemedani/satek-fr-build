@@ -1,6 +1,5 @@
 {
   "files": {
-<<<<<<< HEAD
     "main.css": "/static/css/main.35807230.chunk.css",
     "main.js": "/static/js/main.f9319345.chunk.js",
     "main.js.map": "/static/js/main.f9319345.chunk.js.map",
@@ -17,24 +16,6 @@
     "static/js/2.30919cd7.chunk.js.LICENSE.txt": "/static/js/2.30919cd7.chunk.js.LICENSE.txt",
     "static/media/1.jpg": "/static/media/1.80b17f8b.jpg",
     "static/media/2.jpg": "/static/media/2.d0d1742d.jpg",
-=======
-    "main.css": "/static/css/main.9b9e8f8c.chunk.css",
-    "main.js": "/static/js/main.d9d7a043.chunk.js",
-    "main.js.map": "/static/js/main.d9d7a043.chunk.js.map",
-    "runtime-main.js": "/static/js/runtime-main.f45d44c9.js",
-    "runtime-main.js.map": "/static/js/runtime-main.f45d44c9.js.map",
-    "static/css/2.07e05fbd.chunk.css": "/static/css/2.07e05fbd.chunk.css",
-    "static/js/2.9a6e4945.chunk.js": "/static/js/2.9a6e4945.chunk.js",
-    "static/js/2.9a6e4945.chunk.js.map": "/static/js/2.9a6e4945.chunk.js.map",
-    "index.html": "/index.html",
-    "precache-manifest.b8b6c9d77c9dd89a78748dd9f908532b.js": "/precache-manifest.b8b6c9d77c9dd89a78748dd9f908532b.js",
-    "service-worker.js": "/service-worker.js",
-    "static/css/2.07e05fbd.chunk.css.map": "/static/css/2.07e05fbd.chunk.css.map",
-    "static/css/main.9b9e8f8c.chunk.css.map": "/static/css/main.9b9e8f8c.chunk.css.map",
-    "static/js/2.9a6e4945.chunk.js.LICENSE.txt": "/static/js/2.9a6e4945.chunk.js.LICENSE.txt",
-    "static/media/1.jpg": "/static/media/1.6bfcc4a8.jpg",
-    "static/media/2.jpg": "/static/media/2.1dca8d56.jpg",
->>>>>>> 8d2612f26ea9789070aa699d5545e5b16b122d39
     "static/media/3.jpg": "/static/media/3.49000796.jpg",
     "static/media/index.css": "/static/media/loginfullillustration.98be45fa.svg",
     "static/media/Satek_logo.svg": "/static/media/Satek_logo.8532a923.svg",
@@ -60,14 +41,8 @@
   "entrypoints": [
     "static/js/runtime-main.f45d44c9.js",
     "static/css/2.07e05fbd.chunk.css",
-<<<<<<< HEAD
     "static/js/2.30919cd7.chunk.js",
     "static/css/main.35807230.chunk.css",
     "static/js/main.f9319345.chunk.js"
-=======
-    "static/js/2.9a6e4945.chunk.js",
-    "static/css/main.9b9e8f8c.chunk.css",
-    "static/js/main.d9d7a043.chunk.js"
->>>>>>> 8d2612f26ea9789070aa699d5545e5b16b122d39
   ]
 }
