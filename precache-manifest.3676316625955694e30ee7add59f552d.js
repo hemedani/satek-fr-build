@@ -1,27 +1,27 @@
 self.__precacheManifest = (self.__precacheManifest || []).concat([
   {
-    "revision": "1382797a8634d605fe8b22a462006cd7",
+    "revision": "fe261fced458ca006bad7213dd70efb3",
     "url": "/index.html"
   },
   {
-    "revision": "3ceb1ae7542d796b4819",
+    "revision": "95b539fb2c3c82d3fbbc",
     "url": "/static/css/2.07e05fbd.chunk.css"
   },
   {
-    "revision": "ca33e460ffddd05f07f4",
-    "url": "/static/css/main.9b9e8f8c.chunk.css"
+    "revision": "e7d2c1beb11e56ee80f2",
+    "url": "/static/css/main.35807230.chunk.css"
   },
   {
-    "revision": "3ceb1ae7542d796b4819",
-    "url": "/static/js/2.f411a40e.chunk.js"
+    "revision": "95b539fb2c3c82d3fbbc",
+    "url": "/static/js/2.30919cd7.chunk.js"
   },
   {
-    "revision": "a65a18175dcd110a1552dfcc00c6f6db",
-    "url": "/static/js/2.f411a40e.chunk.js.LICENSE.txt"
+    "revision": "98658c2297f782e2cec63ec3dc624b3d",
+    "url": "/static/js/2.30919cd7.chunk.js.LICENSE.txt"
   },
   {
-    "revision": "ca33e460ffddd05f07f4",
-    "url": "/static/js/main.502a4897.chunk.js"
+    "revision": "e7d2c1beb11e56ee80f2",
+    "url": "/static/js/main.f9319345.chunk.js"
   },
   {
     "revision": "e00cbe4a28e0f4e53e01",
@@ -32,12 +32,24 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/static/media/1.6bfcc4a8.jpg"
   },
   {
+    "revision": "80b17f8bae453b21cb17f37921119249",
+    "url": "/static/media/1.80b17f8b.jpg"
+  },
+  {
     "revision": "1dca8d56139a5c014cfc3669d720077c",
     "url": "/static/media/2.1dca8d56.jpg"
   },
   {
+    "revision": "d0d1742da59b6dcc57ffa0c8dd3a74a8",
+    "url": "/static/media/2.d0d1742d.jpg"
+  },
+  {
     "revision": "49000796c048093942f71f106db02cf8",
     "url": "/static/media/3.49000796.jpg"
+  },
+  {
+    "revision": "864276b11151ac34a6b49f1b8c752d50",
+    "url": "/static/media/Estedad-VF-FD.864276b1.ttf"
   },
   {
     "revision": "30dd6cca6fccc240f64adca1166fabf3",
@@ -142,6 +154,14 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
   {
     "revision": "21e9633ccbde3bd62dbcde8ee9c43b57",
     "url": "/static/media/person.21e9633c.png"
+  },
+  {
+    "revision": "afdeda16d2317dcfff7c781145420e8b",
+    "url": "/static/media/post1.afdeda16.jpg"
+  },
+  {
+    "revision": "06e750cf406dfada96c706599489f812",
+    "url": "/static/media/post2.06e750cf.jpg"
   },
   {
     "revision": "fc41861d6558bab5b30f36293535ae19",
