@@ -1,27 +1,27 @@
 self.__precacheManifest = (self.__precacheManifest || []).concat([
   {
-    "revision": "61f2a55c9cd70582d9d60198553c180a",
+    "revision": "aeca3de105c3e9406ca681e4b65a8112",
     "url": "/index.html"
   },
   {
-    "revision": "7cf0262073eb7a276b67",
+    "revision": "b4a6c9619810eaafa737",
     "url": "/static/css/2.a6c15ed2.chunk.css"
   },
   {
-    "revision": "d03be6913f905012c072",
-    "url": "/static/css/main.4128cb84.chunk.css"
+    "revision": "5c189bafa4e80e958fd3",
+    "url": "/static/css/main.0aefda4f.chunk.css"
   },
   {
-    "revision": "7cf0262073eb7a276b67",
-    "url": "/static/js/2.5e8be74d.chunk.js"
+    "revision": "b4a6c9619810eaafa737",
+    "url": "/static/js/2.fd853439.chunk.js"
   },
   {
     "revision": "8d78a2fb83338f6fe9e35dfb603d2ec1",
-    "url": "/static/js/2.5e8be74d.chunk.js.LICENSE.txt"
+    "url": "/static/js/2.fd853439.chunk.js.LICENSE.txt"
   },
   {
-    "revision": "d03be6913f905012c072",
-    "url": "/static/js/main.f7d65d54.chunk.js"
+    "revision": "5c189bafa4e80e958fd3",
+    "url": "/static/js/main.69597d31.chunk.js"
   },
   {
     "revision": "e00cbe4a28e0f4e53e01",
@@ -54,6 +54,14 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
   {
     "revision": "7139c154aea1ae8208413040bbd4a8f6",
     "url": "/static/media/5.7139c154.jpg"
+  },
+  {
+    "revision": "96232f1c782d99a4115ee6d69b37424d",
+    "url": "/static/media/502 (pwa).96232f1c.svg"
+  },
+  {
+    "revision": "297217f6bb0f72dd2d0ec38871ec06ce",
+    "url": "/static/media/502 (webt-tablet).297217f6.svg"
   },
   {
     "revision": "864276b11151ac34a6b49f1b8c752d50",
@@ -120,18 +128,6 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/static/media/docter.cdb0bfb7.png"
   },
   {
-    "revision": "51ef24df7337934e1b90f09669e46754",
-    "url": "/static/media/empty_list.51ef24df.svg"
-  },
-  {
-    "revision": "d95cb27af8a6a4854a232c4ba703e253",
-    "url": "/static/media/ic_reject_no_border_light.d95cb27a.svg"
-  },
-  {
-    "revision": "6618e5783004fdec3c1888200419b4bc",
-    "url": "/static/media/ic_reload_light.6618e578.svg"
-  },
-  {
     "revision": "fbef03d36c5ce6e416a539e25d983b7d",
     "url": "/static/media/image_not_found.fbef03d3.png"
   },
@@ -152,14 +148,6 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/static/media/mountains.368d4201.jpg"
   },
   {
-    "revision": "df12c8ad14dcb1d2321bd587dbe2fd38",
-    "url": "/static/media/no_connection.df12c8ad.svg"
-  },
-  {
-    "revision": "b93eafba58870965daffdf08b986a527",
-    "url": "/static/media/no_result.b93eafba.svg"
-  },
-  {
     "revision": "21e9633ccbde3bd62dbcde8ee9c43b57",
     "url": "/static/media/person.21e9633c.png"
   },
@@ -172,19 +160,7 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/static/media/post2.06e750cf.jpg"
   },
   {
-    "revision": "fc41861d6558bab5b30f36293535ae19",
-    "url": "/static/media/progress.fc41861d.svg"
-  },
-  {
     "revision": "48c7fa32fe263864f73fdc97c5e3619f",
     "url": "/static/media/satek type.48c7fa32.svg"
-  },
-  {
-    "revision": "927374e1ba5b09bbce1d1bce70d97462",
-    "url": "/static/media/satek_logo.927374e1.svg"
-  },
-  {
-    "revision": "27daa8cb32fa801656f91dbfb63895ef",
-    "url": "/static/media/satek_logo_gray.27daa8cb.svg"
   }
 ]);
