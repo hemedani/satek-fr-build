@@ -1,27 +1,27 @@
 self.__precacheManifest = (self.__precacheManifest || []).concat([
   {
-    "revision": "b2656fbe518c13ca49cefa276465f18c",
+    "revision": "1fd971ed48c7b09b9d7170d05d375003",
     "url": "/index.html"
   },
   {
-    "revision": "608105c0159f4e2772ca",
-    "url": "/static/css/2.a6c15ed2.chunk.css"
+    "revision": "47abf083a1f36ec8413c",
+    "url": "/static/css/2.f93d7bc0.chunk.css"
   },
   {
-    "revision": "d7fedf3fcca9f0f4cec8",
-    "url": "/static/css/main.63b3f3fb.chunk.css"
+    "revision": "83bfb18926b04fe3888d",
+    "url": "/static/css/main.fcc75d32.chunk.css"
   },
   {
-    "revision": "608105c0159f4e2772ca",
-    "url": "/static/js/2.833a4410.chunk.js"
+    "revision": "47abf083a1f36ec8413c",
+    "url": "/static/js/2.061dc5a7.chunk.js"
   },
   {
-    "revision": "8d78a2fb83338f6fe9e35dfb603d2ec1",
-    "url": "/static/js/2.833a4410.chunk.js.LICENSE.txt"
+    "revision": "18b568d47543c115885e496b06c9eead",
+    "url": "/static/js/2.061dc5a7.chunk.js.LICENSE.txt"
   },
   {
-    "revision": "d7fedf3fcca9f0f4cec8",
-    "url": "/static/js/main.165d36ec.chunk.js"
+    "revision": "83bfb18926b04fe3888d",
+    "url": "/static/js/main.e5cca3c3.chunk.js"
   },
   {
     "revision": "e00cbe4a28e0f4e53e01",
@@ -124,10 +124,6 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/static/media/docter-ver.1902a3ab.png"
   },
   {
-    "revision": "cdb0bfb7de38741b751833a1075d28fe",
-    "url": "/static/media/docter.cdb0bfb7.png"
-  },
-  {
     "revision": "fbef03d36c5ce6e416a539e25d983b7d",
     "url": "/static/media/image_not_found.fbef03d3.png"
   },
@@ -140,8 +136,8 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/static/media/kit.c5efd8e0.jpg"
   },
   {
-    "revision": "98be45fa35811161df20d879419dd1b6",
-    "url": "/static/media/loginfullillustration.98be45fa.svg"
+    "revision": "6b3d141a6e02876a0964323669bf03a5",
+    "url": "/static/media/login_illustration.6b3d141a.svg"
   },
   {
     "revision": "368d42019cf5519a3279e610834bee49",
@@ -162,5 +158,9 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
   {
     "revision": "48c7fa32fe263864f73fdc97c5e3619f",
     "url": "/static/media/satek type.48c7fa32.svg"
+  },
+  {
+    "revision": "20f42bb27f47f3ca3089eb137db11c0c",
+    "url": "/static/media/sign-up-background.20f42bb2.jpg"
   }
 ]);

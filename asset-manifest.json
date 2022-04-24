@@ -1,19 +1,19 @@
 {
   "files": {
-    "main.css": "/static/css/main.63b3f3fb.chunk.css",
-    "main.js": "/static/js/main.165d36ec.chunk.js",
-    "main.js.map": "/static/js/main.165d36ec.chunk.js.map",
+    "main.css": "/static/css/main.fcc75d32.chunk.css",
+    "main.js": "/static/js/main.e5cca3c3.chunk.js",
+    "main.js.map": "/static/js/main.e5cca3c3.chunk.js.map",
     "runtime-main.js": "/static/js/runtime-main.f45d44c9.js",
     "runtime-main.js.map": "/static/js/runtime-main.f45d44c9.js.map",
-    "static/css/2.a6c15ed2.chunk.css": "/static/css/2.a6c15ed2.chunk.css",
-    "static/js/2.833a4410.chunk.js": "/static/js/2.833a4410.chunk.js",
-    "static/js/2.833a4410.chunk.js.map": "/static/js/2.833a4410.chunk.js.map",
+    "static/css/2.f93d7bc0.chunk.css": "/static/css/2.f93d7bc0.chunk.css",
+    "static/js/2.061dc5a7.chunk.js": "/static/js/2.061dc5a7.chunk.js",
+    "static/js/2.061dc5a7.chunk.js.map": "/static/js/2.061dc5a7.chunk.js.map",
     "index.html": "/index.html",
-    "precache-manifest.500cc8eb49f4d03896fc2a2805d00ec6.js": "/precache-manifest.500cc8eb49f4d03896fc2a2805d00ec6.js",
+    "precache-manifest.12a660d96b8eccd372e8108dc7055092.js": "/precache-manifest.12a660d96b8eccd372e8108dc7055092.js",
     "service-worker.js": "/service-worker.js",
-    "static/css/2.a6c15ed2.chunk.css.map": "/static/css/2.a6c15ed2.chunk.css.map",
-    "static/css/main.63b3f3fb.chunk.css.map": "/static/css/main.63b3f3fb.chunk.css.map",
-    "static/js/2.833a4410.chunk.js.LICENSE.txt": "/static/js/2.833a4410.chunk.js.LICENSE.txt",
+    "static/css/2.f93d7bc0.chunk.css.map": "/static/css/2.f93d7bc0.chunk.css.map",
+    "static/css/main.fcc75d32.chunk.css.map": "/static/css/main.fcc75d32.chunk.css.map",
+    "static/js/2.061dc5a7.chunk.js.LICENSE.txt": "/static/js/2.061dc5a7.chunk.js.LICENSE.txt",
     "static/media/1.jpg": "/static/media/1.80b17f8b.jpg",
     "static/media/2.jpg": "/static/media/2.d0d1742d.jpg",
     "static/media/3.jpg": "/static/media/3.49000796.jpg",
@@ -21,7 +21,7 @@
     "static/media/5.jpg": "/static/media/5.7139c154.jpg",
     "static/media/502 (pwa).svg": "/static/media/502 (pwa).96232f1c.svg",
     "static/media/502 (webt-tablet).svg": "/static/media/502 (webt-tablet).297217f6.svg",
-    "static/media/index.css": "/static/media/loginfullillustration.98be45fa.svg",
+    "static/media/index.css": "/static/media/sign-up-background.20f42bb2.jpg",
     "static/media/Satek_logo.svg": "/static/media/Satek_logo.8532a923.svg",
     "static/media/Sateklogo.svg": "/static/media/Sateklogo.32dfd236.svg",
     "static/media/about-us-group.jpg": "/static/media/about-us-group.c6a7fc41.jpg",
@@ -36,9 +36,9 @@
   },
   "entrypoints": [
     "static/js/runtime-main.f45d44c9.js",
-    "static/css/2.a6c15ed2.chunk.css",
-    "static/js/2.833a4410.chunk.js",
-    "static/css/main.63b3f3fb.chunk.css",
-    "static/js/main.165d36ec.chunk.js"
+    "static/css/2.f93d7bc0.chunk.css",
+    "static/js/2.061dc5a7.chunk.js",
+    "static/css/main.fcc75d32.chunk.css",
+    "static/js/main.e5cca3c3.chunk.js"
   ]
 }
